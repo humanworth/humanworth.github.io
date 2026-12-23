@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Publications - Ali Abbasi Tadi">
+    <title>Publications | Ali Abbasi Tadi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">AAT</a>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html" class="nav-link">About</a></li>
+                <li><a href="publications.html" class="nav-link active">Publications</a></li>
+                <li><a href="experience.html" class="nav-link">Experience</a></li>
+                <li><a href="talks.html" class="nav-link">Talks</a></li>
+                <li><a href="teaching.html" class="nav-link">Teaching &amp; Service</a></li>
+                <li><a href="assets/Ali-Abbasi-Tadi-CV.pdf" target="_blank" rel="noopener" class="nav-link nav-cv">CV</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section class="page-header">
+            <div class="container page-header-inner">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" aria-hidden="true"><path fill="rgba(255,255,255,0.9)" d="M256 32L0 160l96 48v112c0 26.5 71.6 64 160 64s160-37.5 160-64V208l64-32V320h32V160L256 32zm140.1 128L256 231.9 115.9 160 256 88.1 396.1 160zM352 320c0 9.6-41.3 32-96 32s-96-22.4-96-32v-89.6l96 48 96-48V320z"/></svg>
+                <div>
+                    <h1>Publications</h1>
+                    <p class="page-intro">Papers, preprints and patents. For citation counts, see my
+                        <a href="https://scholar.google.com/citations?user=mlbVx4kAAAAJ" target="_blank" rel="noopener">Google Scholar</a> page.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+
+                <h2 class="section-title">Preprints</h2>
+                <div class="publications-list">
+                    <article class="publication">
+                        <div class="pub-row">
+                            <div class="pub-thumb t-fl"><span class="topic">Federated LLMs · SGX</span><span class="acr">Trust&shy;former</span></div>
+                            <div class="pub-body">
+                                <h3 class="pub-title">Trustformer: A Trusted Federated Transformer</h3>
+                                <p class="pub-authors"><strong>Ali Abbasi Tadi</strong>, Dima Alhadidi, Luis Rueda</p>
+                                <p class="pub-venue-line"><em>arXiv:2501.11706, 2025 (under review)</em></p>
+                                <div class="pub-actions">
+                                    <button class="pub-abs-btn">Abstract</button>
+                                    <a href="https://arxiv.org/abs/2501.11706" target="_blank" rel="noopener" class="pub-action-link">Paper</a>
+                                    <a href="https://github.com/humanworth/Trustformer" target="_blank" rel="noopener" class="pub-action-link">Code</a>
+                                    <a href="https://arxiv.org/bibtex/2501.11706" target="_blank" rel="noopener" class="pub-action-link">BibTeX</a>
+                                </div>
+                            </div>
+                            <div class="pub-year">2025</div>
+                        </div>
+                        <div class="pub-abstract hidden">
+                            <p>Transformers, a cornerstone of deep-learning architectures for sequential data, have achieved state-of-the-art results in tasks like Natural Language Processing (NLP). Models such as BERT and GPT-3 exemplify their success and have driven the rise of large language models (LLMs). However, a critical challenge persists: safeguarding the privacy of data used in LLM training. Privacy-preserving techniques like Federated Learning (FL) offer potential solutions, but practical limitations hinder their effectiveness for Transformer training. Two primary issues are (I) the risk of sensitive information leakage due to aggregation methods like FedAvg or FedSGD, and (II) the high communication overhead caused by the large size of Transformer models. This paper introduces a novel FL method that reduces communication overhead while maintaining competitive utility. Our approach avoids sharing full model weights by simulating a global model locally. We apply k-means clustering to each Transformer layer, compute centroids locally, and transmit only these centroids to the server instead of full weights or gradients. To enhance security, we leverage Intel SGX for secure transmission of centroids. Evaluated on a translation task, our method achieves utility comparable to state-of-the-art baselines while significantly reducing communication costs. This provides a more efficient and privacy-preserving FL solution for Transformer models.</p>
+                        </div>
+                    </article>
+                </div>
+
+                <h2 class="section-title">Journal and Conference Papers</h2>
+                <div class="publications-list">
+
+                    <article class="publication">
+                        <div class="pub-row">
+                            <div class="pub-thumb t-llm"><span class="topic">LLM Privacy Attacks</span><span class="acr">BTDT</span></div>
+                            <div class="pub-body">
+                                <h3 class="pub-title">BTDT: Membership Inference Attacks Against Large Language Models</h3>
+                                <p class="pub-authors">Shadi Farokhghate, <strong>Ali Abbasi Tadi</strong>, Dima Alhadidi</p>
+                                <p class="pub-venue-line"><em>International Conference on Availability, Reliability and Security (ARES), 2025</em></p>
+                                <div class="pub-actions">
+                                    <button class="pub-abs-btn">Summary</button>
+                                    <a href="https://doi.org/10.1007/978-3-032-00624-0_21" target="_blank" rel="noopener" class="pub-action-link">Paper</a>
+                                </div>
+                            </div>
+                            <div class="pub-year">2025</div>
+                        </div>
+                        <div class="pub-abstract hidden">
+                            <p>BTDT is a membership inference attack against large language models based on back-translation: it tests whether a given text was part of an LLM's training data.</p>
+                        </div>
+                    </article>
+
+                    <article class="publication">
+                        <div class="pub-row">
+                            <div class="pub-thumb t-fl"><span class="topic">Vertical FL · Secret Sharing</span><span class="acr">FedMod</span></div>
+                            <div class="pub-body">
+                                <h3 class="pub-title">FedMod: Vertical Federated Learning Using Multi-Server Secret Sharing</h3>
+                                <p class="pub-authors">Kasra Mojallal, <strong>Ali Abbasi Tadi</strong>, Dima Alhadidi</p>
+                                <p class="pub-venue-line"><em>International Database Engineered Applications Symposium (IDEAS), 2025</em></p>
+                                <div class="pub-actions">
+                                    <button class="pub-abs-btn">Summary</button>
+                                    <a href="https://doi.org/10.1007/978-3-032-06744-9_10" target="_blank" rel="noopener" class="pub-action-link">Paper</a>
+                                </div>
+                            </div>
+                            <div class="pub-year">2025</div>
+                        </div>
+                        <div class="pub-abstract hidden">
+                            <p>FedMod is a vertical federated learning scheme in which parties holding different features of the same records train a joint model, protected by secret sharing across multiple servers.</p>
+                        </div>
+                    </article>
+
+                    <article class="publication">
+                        <div class="pub-row">
+                            <div class="pub-thumb t-bio"><span class="topic">Genomic Privacy · SGX</span><span class="acr">PPPCT</span></div>
+                            <div class="pub-body">
+                                <h3 class="pub-title">PPPCT: Privacy-Preserving Framework for Parallel Clustering Transcriptomics Data</h3>
+                                <p class="pub-authors"><strong>Ali Abbasi Tadi</strong>, Dima Alhadidi, Luis Rueda</p>
+                                <p class="pub-venue-line"><em>Computers in Biology and Medicine, vol. 173, 2024</em></p>
+                                <div class="pub-actions">
+                                    <button class="pub-abs-btn">Abstract</button>
+                                    <a href="https://doi.org/10.1016/j.compbiomed.2024.108351" target="_blank" rel="noopener" class="pub-action-link">Paper</a>
+                                    <a href="https://github.com/University-of-Windsor/PPPCT" target="_blank" rel="noopener" class="pub-action-link">Code</a>
+                                </div>
+                            </div>
+                            <div class="pub-year">2024</div>
+                        </div>
+                        <div class="pub-abstract hidden">
+                            <p>Single-cell transcriptomics data provides crucial insights into patients' health, yet poses significant privacy concerns. Genomic data privacy attacks can have deep implications, encompassing not only the patients' health information but also extending widely to compromise their families'. Moreover, the permanence of leaked data exacerbates the challenges, making retraction an impossibility. While extensive efforts have been directed towards clustering single-cell transcriptomics data, addressing critical challenges, especially in the realm of privacy, remains pivotal. This paper introduces an efficient, fast, privacy-preserving approach for clustering single-cell RNA-sequencing (scRNA-seq) datasets. The key contributions include ensuring data privacy, achieving high-quality clustering, accommodating the high dimensionality inherent in the datasets, and maintaining reasonable computation time for big-scale datasets. Our proposed approach utilizes the map-reduce scheme to parallelize clustering, addressing intensive calculation challenges. Intel Software Guard eXtension (SGX) processors are used to ensure the security of sensitive code and data during processing. Additionally, the approach incorporates a logarithm transformation as a preprocessing step, employs non-negative matrix factorization for dimensionality reduction, and utilizes parallel k-means for clustering. The approach fully leverages the computing capabilities of all processing resources within a secure private cloud environment. Experimental results demonstrate the efficacy of our approach in preserving patient privacy while surpassing state-of-the-art methods in both clustering quality and computation time. Our method consistently achieves a minimum of 7% higher Adjusted Rand Index (ARI) than existing approaches, contingent on dataset size. Additionally, due to parallel computations and dimensionality reduction, our approach exhibits efficiency, converging to very good results in less than 10 seconds for a scRNA-seq dataset with 5000 genes and 6000 cells when prioritizing privacy and under two seconds without privacy considerations.</p>
+                        </div>
+                    </article>
+
+                    <article class="publication">
+                        <div class="pub-row">
+                            <div class="pub-thumb t-mia"><span class="topic">Membership Inference</span><span class="acr">MIA: FL vs CL</span></div>
+                            <div class="pub-body">
+                                <h3 class="pub-title">Comparative Analysis of Membership Inference Attacks in Federated and Centralized Learning</h3>
+                                <p class="pub-authors"><strong>Ali Abbasi Tadi</strong>, Saroj Dayal, Dima Alhadidi, Noman Mohammed</p>
+                                <p class="pub-venue-line"><em>Information, vol. 14, no. 11, 2023</em></p>
+                                <div class="pub-actions">
+                                    <button class="pub-abs-btn">Abstract</button>
+                                    <a href="https://doi.org/10.3390/info14110620" target="_blank" rel="noopener" class="pub-action-link">Paper</a>
+                                    <a href="https://github.com/humanworth/Comparative-Analysis-of-MIA" target="_blank" rel="noopener" class="pub-action-link">Code</a>
+                                </div>
+                            </div>
+                            <div class="pub-year">2023</div>
+                        </div>
+                        <div class="pub-abstract hidden">
+                            <p>The vulnerability of machine learning models to membership inference attacks, which aim to determine whether a specific record belongs to the training dataset, is explored in this paper. Federated learning allows multiple parties to independently train a model without sharing or centralizing their data, offering privacy advantages. However, when private datasets are used in federated learning and model access is granted, the risk of membership inference attacks emerges, potentially compromising sensitive data. To address this, effective defenses in a federated learning environment must be developed without compromising the utility of the target model. This study empirically investigates and compares membership inference attack methodologies in both federated and centralized learning environments, utilizing diverse optimizers and assessing attacks with and without defenses on image and tabular datasets. The findings demonstrate that a combination of knowledge distillation and conventional mitigation techniques (such as Gaussian dropout, Gaussian noise, and activity regularization) significantly mitigates the risk of information leakage in both federated and centralized settings.</p>
+                        </div>
+                    </article>
+
+                    <article class="publication">
+                        <div class="pub-row">
+                            <div class="pub-thumb t-mia"><span class="topic">Membership Inference</span><span class="acr">MIA in FL</span></div>
+                            <div class="pub-body">
+                                <h3 class="pub-title">Comparative Analysis of Membership Inference Attacks in Federated Learning</h3>
+                                <p class="pub-authors">Saroj Dayal, Dima Alhadidi, <strong>Ali Abbasi Tadi</strong>, Noman Mohammed</p>
+                                <p class="pub-venue-line"><em>International Database Engineered Applications Symposium (IDEAS), 2023</em></p>
+                                <div class="pub-actions">
+                                    <a href="https://doi.org/10.1145/3589462.3589502" target="_blank" rel="noopener" class="pub-action-link">Paper</a>
+                                </div>
+                            </div>
+                            <div class="pub-year">2023</div>
+                        </div>
+                    </article>
+
+                    <article class="publication">
+                        <div class="pub-row">
+                            <div class="pub-thumb t-graph"><span class="topic">Social Network Clustering</span><span class="acr">NICASN</span></div>
+                            <div class="pub-body">
+                                <h3 class="pub-title">NICASN: Non-negative Matrix Factorization and Independent Component Analysis for Clustering Social Networks</h3>
+                                <p class="pub-authors"><strong>Ali Abbasi Tadi</strong>, Luis Rueda, Dima Alhadidi</p>
+                                <p class="pub-venue-line"><em>Canadian Conference on Artificial Intelligence, 2022</em> &nbsp;<span class="award">🏆 Best Paper Award</span></p>
+                                <div class="pub-actions">
+                                    <a href="https://doi.org/10.21428/594757db.c6794307" target="_blank" rel="noopener" class="pub-action-link">Paper</a>
+                                </div>
+                            </div>
+                            <div class="pub-year">2022</div>
+                        </div>
+                    </article>
+
+                    <article class="publication">
+                        <div class="pub-row">
+                            <div class="pub-thumb t-cloud"><span class="topic">Cloud Scheduling</span><span class="acr">OASM</span></div>
+                            <div class="pub-body">
+                                <h3 class="pub-title">OASM: An Overload-Aware Workload Scheduling Method for Cloud Computing Based on Biogeographical Optimization</h3>
+                                <p class="pub-authors"><strong>Ali Abbasi Tadi</strong>, Mohammad Reza Khayyambashi, Hadi Khosravi-Farsani</p>
+                                <p class="pub-venue-line"><em>International Journal of Network Management, vol. 30, no. 4, 2020</em></p>
+                                <div class="pub-actions">
+                                    <button class="pub-abs-btn">Abstract</button>
+                                    <a href="https://doi.org/10.1002/nem.2105" target="_blank" rel="noopener" class="pub-action-link">Paper</a>
+                                    <a href="https://github.com/humanworth/CloudsimBio-GeographySource" target="_blank" rel="noopener" class="pub-action-link">Code</a>
+                                </div>
+                            </div>
+                            <div class="pub-year">2020</div>
+                        </div>
+                        <div class="pub-abstract hidden">
+                            <p>With the daily increase in the number of cloud users and the volume of submitted workloads, load balancing (LB) over clouds followed by a reduction in users' response time is emerging as a vital issue. To successfully address the LB problem, we have optimized workload distribution among virtual machines (VMs). This approach consists of two parts: Firstly, a meta-heuristic method based on biogeographical optimization for workload dispatching among VMs is introduced; secondly, we propose an innovative heuristic algorithm inspired by the &ldquo;Banker algorithm&rdquo; that runs in core scheduler to control and avoid VM overloads. The combination of these two (meta-)heuristic algorithms constitutes an LB approach through which we have been able to reduce the value of the makespan to a reasonable time frame. Moreover, an information base repository (IBR) is introduced to maintain the online processing status of physical machines (PMs) and VMs. In our approach, data stored in IBR are retrieved when needed. This approach is compared with well-known (non-)evolutionary approaches, such as round-robin, max-min, MGGS, and TBSLB-PSO. Experimental results reveal that our proposed approach outperforms its counterparts in a heterogeneous environment when the resources are smaller than the workloads. Moreover, the utilization of physical resources gradually increases. Therefore, optimal workload scheduling, as well as the lack of overload occurrence, results in a reduction in makespan.</p>
+                        </div>
+                    </article>
+
+                    <article class="publication">
+                        <div class="pub-row">
+                            <div class="pub-thumb t-cloud"><span class="topic">Cloud Load Balancing</span><span class="acr">Cuckoo LB</span></div>
+                            <div class="pub-body">
+                                <h3 class="pub-title">Load Balancing in Cloud Computing Using Cuckoo Optimization Algorithm</h3>
+                                <p class="pub-authors"><strong>Ali Abbasi Tadi</strong>, Z. Aghajanloo</p>
+                                <p class="pub-venue-line"><em>Journal of Innovative Research in Engineering Sciences, vol. 4, no. 4, 2018</em></p>
+                            </div>
+                            <div class="pub-year">2018</div>
+                        </div>
+                    </article>
+
+                    <article class="publication">
+                        <div class="pub-row">
+                            <div class="pub-thumb t-cloud"><span class="topic">Data Center Scheduling</span><span class="acr">BBO Sched.</span></div>
+                            <div class="pub-body">
+                                <h3 class="pub-title">Data Center Task Scheduling Through Biogeography-Based Optimization Model with the Aim of Reducing Makespan</h3>
+                                <p class="pub-authors"><strong>Ali Abbasi Tadi</strong>, Mohammad Reza Khayyambashi, Hadi Khosravi-Farsani</p>
+                                <p class="pub-venue-line"><em>International Conference on Computer and Knowledge Engineering (ICCKE), 2016</em></p>
+                                <div class="pub-actions">
+                                    <a href="https://doi.org/10.1109/ICCKE.2016.7802113" target="_blank" rel="noopener" class="pub-action-link">Paper</a>
+                                </div>
+                            </div>
+                            <div class="pub-year">2016</div>
+                        </div>
+                    </article>
+                </div>
+
+                <h2 class="section-title">Patents (Filed)</h2>
+                <div class="entry">
+                    <div class="entry-head"><span class="entry-title">Automatic AI Adversarial Attack Generation</span><span class="entry-date">Jul 2025</span></div>
+                    <div class="entry-org">TD Bank Group · co-inventor</div>
+                    <p style="margin:.5rem 0 0">LLM agents that generate and adapt adversarial attacks against LLM and RAG systems.</p>
+                </div>
+                <div class="entry">
+                    <div class="entry-head"><span class="entry-title">RAG-Based Attacks Against RAG Systems</span><span class="entry-date">Jul 2025</span></div>
+                    <div class="entry-org">TD Bank Group · co-inventor</div>
+                    <p style="margin:.5rem 0 0">Using retrieval-augmented generation itself to attack retrieval pipelines.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer"><p>&copy; <span id="year">2026</span> Ali Abbasi Tadi. All rights reserved.</p></footer>
+    <script src="js/main.js"></script>
+</body>
+</html>

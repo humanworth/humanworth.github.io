@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Experience - Ali Abbasi Tadi">
+    <title>Experience | Ali Abbasi Tadi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">AAT</a>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html" class="nav-link">About</a></li>
+                <li><a href="publications.html" class="nav-link">Publications</a></li>
+                <li><a href="experience.html" class="nav-link active">Experience</a></li>
+                <li><a href="talks.html" class="nav-link">Talks</a></li>
+                <li><a href="teaching.html" class="nav-link">Teaching &amp; Service</a></li>
+                <li><a href="assets/Ali-Abbasi-Tadi-CV.pdf" target="_blank" rel="noopener" class="nav-link nav-cv">CV</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section class="page-header">
+            <div class="container page-header-inner">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.9)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+                <div>
+                    <h1>Experience</h1>
+                    <p class="page-intro">Applied AI security research, doctoral research, and a decade-plus of engineering.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title">Research Experience</h2>
+
+                <div class="entry">
+                    <div class="entry-head">
+                        <span class="entry-title">Machine Learning Engineer, Applied AI Security Research</span>
+                        <span class="entry-date">Mar 2025 – Present</span>
+                    </div>
+                    <div class="entry-org">TD Bank Group · Toronto, ON</div>
+                    <ul>
+                        <li>Co-invented an automated adversarial-attack generation method in which LLM agents generate and adapt attacks against LLM and RAG systems (patent filed July 2025).</li>
+                        <li>Co-invented a RAG-based attack against RAG systems, using retrieval-augmented generation to attack retrieval pipelines (patent filed July 2025).</li>
+                        <li>Fine-tuned a Mistral LLM with LoRA on DeepSpeed distributed training as a dedicated attacker model that generates novel adversarial prompts safety-aligned LLMs refuse to produce, extending red-team coverage.</li>
+                        <li>Developed testing methodologies for emerging threats (prompt injection, model inversion, data exfiltration) that inform internal standards for secure AI deployment.</li>
+                        <li>Evaluate enterprise LLM, RAG and agentic systems before and after release, and track new adversarial ML research to assess its impact on deployed systems.</li>
+                        <li>Communicate findings to senior stakeholders through AI risk assessments and Model Risk Management documentation.</li>
+                    </ul>
+                </div>
+
+                <div class="entry">
+                    <div class="entry-head">
+                        <span class="entry-title">Research Assistant (PhD)</span>
+                        <span class="entry-date">Jan 2021 – Feb 2025</span>
+                    </div>
+                    <div class="entry-org">University of Windsor · Advisor: Dr. Dima Alhadidi</div>
+                    <ul>
+                        <li>Proposed <strong>BTDT</strong>, a membership inference attack against large language models based on back-translation (ARES 2025).</li>
+                        <li>Designed <strong>Trustformer</strong>, a federated learning method for transformers in which clients share k-means centroids of their layers instead of full weights, transmitted securely via Intel SGX; matched state-of-the-art utility on translation while significantly cutting communication cost (arXiv 2025).</li>
+                        <li>Developed <strong>FedMod</strong>, a vertical federated learning scheme using multi-server secret sharing (IDEAS 2025).</li>
+                        <li>Built <strong>PPPCT</strong>, the first privacy-preserving parallel clustering framework for single-cell transcriptomics data, outperforming prior methods (Computers in Biology and Medicine).</li>
+                        <li>Benchmarked membership inference attacks in federated versus centralized learning and evaluated mitigations (Information 2023; IDEAS 2023).</li>
+                        <li>Co-authored with six researchers and mentored graduate students in privacy-preserving ML, all of whose work was accepted for conference presentation or publication.</li>
+                    </ul>
+                </div>
+
+                <h2 class="section-title">Industry Engineering</h2>
+
+                <div class="entry">
+                    <div class="entry-head">
+                        <span class="entry-title">Software Engineer, Site Reliability (part-time)</span>
+                        <span class="entry-date">2021 – 2023</span>
+                    </div>
+                    <div class="entry-org">Thirdstream Inc. · Canada</div>
+                    <ul>
+                        <li>Re-architected .NET microservices on Azure for financial-institution platforms, cutting API latency by about 20%.</li>
+                        <li>Monitored production with Azure Application Insights and telemetry, took part in on-call incident response, and worked with customer financial institutions.</li>
+                    </ul>
+                </div>
+
+                <div class="entry">
+                    <div class="entry-head">
+                        <span class="entry-title">Head of IT</span>
+                        <span class="entry-date">2017 – 2020</span>
+                    </div>
+                    <div class="entry-org">Isfahan Regional Metro Company · Iran</div>
+                    <ul>
+                        <li>Led the information security program to ISMS certification, including penetration testing.</li>
+                    </ul>
+                </div>
+
+                <div class="entry">
+                    <div class="entry-head">
+                        <span class="entry-title">Network Specialist and Software Developer</span>
+                        <span class="entry-date">2012 – 2016</span>
+                    </div>
+                    <div class="entry-org">Iran</div>
+                    <ul>
+                        <li>Built enterprise web applications and a 40 km fiber-optic network.</li>
+                    </ul>
+                </div>
+
+                <h2 class="section-title">Education</h2>
+                <div class="entry">
+                    <div class="entry-head"><span class="entry-title">PhD, Computer Science</span><span class="entry-date">2025</span></div>
+                    <div class="entry-org">University of Windsor, ON</div>
+                    <p style="margin:.5rem 0 0">Dissertation: <em>Privacy-Preserving Techniques in Modern Machine Learning Models</em>. Advisor: Dr. Dima Alhadidi. NSERC-funded; four-year graduate assistantship.</p>
+                </div>
+                <div class="entry">
+                    <div class="entry-head"><span class="entry-title">MSc, Computer Network Engineering</span><span class="entry-date">2017</span></div>
+                    <div class="entry-org">Safahan Institute of Higher Education, Iran</div>
+                </div>
+                <div class="entry">
+                    <div class="entry-head"><span class="entry-title">BSc, Software Engineering</span><span class="entry-date">2011</span></div>
+                    <div class="entry-org">Isfahan University of Technology, Iran</div>
+                </div>
+
+                <h2 class="section-title">Skills</h2>
+                <div class="entry">
+                    <div class="entry-title">Research &amp; ML</div>
+                    <div class="tag-list">
+                        <span class="tag">Python</span><span class="tag">PyTorch</span><span class="tag">Hugging Face Transformers</span><span class="tag">DeepSpeed</span><span class="tag">LoRA / PEFT</span><span class="tag">RLHF / DPO</span><span class="tag">LangChain</span><span class="tag">LangGraph</span><span class="tag">scikit-learn</span><span class="tag">C / C++</span><span class="tag">SQL</span>
+                    </div>
+                </div>
+                <div class="entry">
+                    <div class="entry-title">Privacy &amp; Security</div>
+                    <div class="tag-list">
+                        <span class="tag">LLM red teaming</span><span class="tag">Prompt injection</span><span class="tag">Membership inference</span><span class="tag">Intel SGX</span><span class="tag">Gramine</span><span class="tag">Homomorphic encryption</span><span class="tag">Secure multi-party computation</span><span class="tag">Differential privacy</span>
+                    </div>
+                </div>
+                <div class="entry">
+                    <div class="entry-title">Infrastructure</div>
+                    <div class="tag-list">
+                        <span class="tag">Docker</span><span class="tag">Kubernetes</span><span class="tag">Azure</span><span class="tag">Azure ML</span><span class="tag">Azure DevOps</span><span class="tag">Terraform</span><span class="tag">CI/CD</span><span class="tag">Linux</span><span class="tag">Git</span><span class="tag">HPC &amp; GPU training</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer"><p>&copy; <span id="year">2026</span> Ali Abbasi Tadi. All rights reserved.</p></footer>
+    <script src="js/main.js"></script>
+</body>
+</html>
