@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Ali Abbasi Tadi, PhD — AI security and trustworthy machine learning researcher. LLM red teaming, membership inference, privacy-preserving and federated learning.">
-    <title>Ali Abbasi Tadi | AI Security Researcher</title>
+    <meta name="description" content="Ali Abbasi Tadi, PhD — independent machine learning scientist in applied AI security, AI safety and trustworthy AI. LLM red teaming, abliteration, membership inference, privacy-preserving and federated learning.">
+    <title>Ali Abbasi Tadi | Applied AI Security</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
@@ -13,7 +13,7 @@
 <body>
     <nav class="navbar" id="navbar">
         <div class="nav-container">
-            <a href="index.html" class="nav-logo">AAT</a>
+            <a href="index.html" class="nav-logo">Ali Abbasi Tadi</a>
             <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
             <ul class="nav-menu" id="nav-menu">
                 <li><a href="index.html" class="nav-link active">About</a></li>
@@ -30,10 +30,12 @@
         <div class="about-section">
             <!-- Left: photo, name, links -->
             <div class="about-left">
-                <div class="about-photo-fallback" aria-hidden="true">AAT</div>AAT</div>'">
+                <div class="about-photo-fallback" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="84" height="84" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5 4 5.5v6c0 5 3.4 8.9 8 10 4.6-1.1 8-5 8-10v-6l-8-3Z"/><circle cx="12" cy="11" r="2.2"/><path d="M12 8.8V6.5M12 15.5v-2.3M9.8 11H7.5M16.5 11h-2.3"/></svg>
+                </div>
                 <div class="about-name">Ali Abbasi Tadi</div>
                 <div class="about-title">
-                    ML Engineer, Applied AI Security Research<br>TD Bank Group · Toronto
+                    Independent Machine Learning Scientist<br>Applied AI Security
                 </div>
                 <div class="about-social">
                     <a href="mailto:ali.abbasi.tadi@gmail.com" aria-label="Email" title="Email">
@@ -56,12 +58,18 @@
                 <h1>Ali Abbasi Tadi <span class="degree">PhD</span></h1>
                 <div class="about-bio">
                     <p>
-                        I'm a Machine Learning Engineer in <strong>Applied AI Security Research</strong> at
-                        <a href="https://www.td.com/" target="_blank" rel="noopener">TD Bank Group</a> in Toronto, where I evaluate
-                        enterprise LLM, RAG and agentic systems before and after release and build methods to attack them before
-                        adversaries do. My work there has led to <strong>two filed patents</strong> on automated adversarial attack
-                        generation and RAG-based attacks against RAG systems.
+                        I'm an <strong>independent Machine Learning Scientist</strong> working on <strong>applied AI security</strong>,
+                        <strong>AI safety</strong> and <strong>trustworthy AI</strong>: finding out how AI systems fail under attack and
+                        building the methods to test and defend them. In industry, I work in Applied AI Security Research at
+                        <a href="https://www.td.com/" target="_blank" rel="noopener">TD Bank Group</a> in Toronto, evaluating
+                        LLM, RAG and agentic systems; that work has led to <strong>two filed patents</strong> on automated adversarial
+                        attack generation and RAG-based attacks against RAG systems.
                     </p>
+                    <div class="now-block">
+                        <span class="now-label">Currently</span>
+                        Researching <strong>LLM abliteration</strong>: removing a safety-aligned model's refusal behaviour by editing
+                        its weights, and what that reveals about how robust safety alignment really is.
+                    </div>
                     <p>
                         I received my PhD in Computer Science from the <a href="https://www.uwindsor.ca/" target="_blank" rel="noopener">University of Windsor</a>
                         in 2025, advised by <a href="https://scholar.google.com/scholar?q=Dima+Alhadidi" target="_blank" rel="noopener">Dr. Dima Alhadidi</a>.
@@ -78,8 +86,9 @@
                     </p>
 
                     <div class="vision-block">
-                        <p class="lead">My research sits where attacks on AI systems meet defenses for them:</p>
+                        <p class="lead">My research interests: AI security, AI safety and trustworthy AI, where attacks on AI systems meet defenses for them:</p>
                         <ul>
+                            <li><strong>Stress-testing</strong> safety: how robust alignment and refusal behaviour are, including LLM abliteration, and how to evaluate AI systems so they can be trusted</li>
                             <li><strong>Breaking</strong> LLM systems: automated red teaming with adversarial agents and purpose-trained attacker models, prompt injection, jailbreaks, and attacks on RAG and agentic pipelines</li>
                             <li><strong>Measuring</strong> what models leak: membership inference, data leakage and model inversion</li>
                             <li><strong>Protecting</strong> the data they learn from: federated learning, secret sharing, secure aggregation, differential privacy and Intel SGX</li>
@@ -103,6 +112,10 @@
                 News
             </h2>
             <div class="news-box">
+                <div class="news-item">
+                    <span class="news-date">Now</span>
+                    <div class="news-content">Researching <strong>LLM abliteration</strong> and what it means for the robustness of safety alignment.</div>
+                </div>
                 <div class="news-item">
                     <span class="news-date">2026</span>
                     <div class="news-content">Served as a judge at the <strong>Genesis AI Hackathon 2026</strong>, University of Toronto, evaluating generative AI systems for safety, adversarial resilience and secure agentic design.</div>
@@ -155,7 +168,10 @@
         </div>
     </main>
 
-    <footer class="footer"><p>&copy; <span id="year">2026</span> Ali Abbasi Tadi. All rights reserved.</p></footer>
+    <footer class="footer">
+        <p>&copy; <span id="year">2026</span> Ali Abbasi Tadi. All rights reserved.</p>
+        <p class="footer-note">This is a personal website. The views, projects and opinions here are my own and do not represent my employer or my employer's projects, data or insights.</p>
+    </footer>
     <script src="js/main.js"></script>
 </body>
 </html>
