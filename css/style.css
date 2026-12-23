@@ -247,3 +247,9 @@ main { padding-top: var(--nav-height); min-height: calc(100vh - 80px); }
 }
 .footer .footer-note { margin-top: .4rem; font-size: .8rem; color: rgba(255,255,255,.55); max-width: 760px; margin-left: auto; margin-right: auto; }
 @media (max-width: 560px) { .nav-logo { font-size: 1.1rem; } }
+
+/* Employer disclaimer under the social icons */
+.about-disclaimer {
+    margin: 1rem 0 0; max-width: 240px; font-size: .8rem; line-height: 1.5; font-style: italic;
+    color: var(--text-light); border-top: 1px solid var(--border); padding-top: .8rem;
+}
